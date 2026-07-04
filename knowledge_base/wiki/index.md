@@ -1,0 +1,55 @@
+# Wiki Index
+
+**Purpose**: Master catalog of all wiki pages with one-line summaries
+**Last Updated**: 2026-07-03
+
+---
+
+## System & Meta
+
+- **[[log]]**: Chronological record of wiki changes and ingests
+
+---
+
+## Decision Log
+
+Architecture decisions and design rationale are tracked in `decision_log/`
+
+- **[[decision_log/initial-system-design]]**: Core architecture of the Second Brain system
+
+---
+
+## Context
+
+General knowledge pages about concepts, entities, and topics are organized in `context/`
+
+*No pages yet - will be populated as sources are ingested*
+
+---
+
+## How to Use This Index
+
+**For Humans:**
+- Scan categories to find relevant pages
+- Click links to navigate to full content
+- Check "Last Updated" dates to see freshness
+
+**For Skills:**
+- Use this to discover what knowledge exists
+- Check here before creating new pages (avoid duplicates)
+- Update this file whenever pages are created/updated
+- Maintain category organization as wiki grows
+
+**Categories:**
+- **System & Meta**: Files about the wiki itself
+- **Decision Log**: Architectural decisions and rationale
+- **Context**: General knowledge (concepts, entities, topics)
+- More categories will emerge as content grows
+
+---
+
+## Statistics
+
+- **Total Pages**: 2
+- **Last Ingest**: None yet
+- **Last Lint**: Not yet performed
