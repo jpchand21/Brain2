@@ -284,7 +284,7 @@ Related: [[log]] shows this was decided on 2026-07-03 during system initializati
 
 **System Structure**:
 - According to [[log]], the system was initialized on 2026-07-03
-- [[index]] shows the wiki is organized into categories: System & Meta, Decision Log, and Context
+- [[index]] shows the wiki is organized into categories: System & Meta, Decision Log, and Content
 
 **Key Architectural Principles** (from [[initial-system-design]]):
 - Knowledge compounding through wiki maintenance
@@ -292,19 +292,19 @@ Related: [[log]] shows this was decided on 2026-07-03 during system initializati
 - Specialized skills with clear boundaries
 - Deferred automation (task handoff, pipelines)
 
-The wiki currently focuses on meta-documentation about itself. As sources are ingested, the Context category will grow with domain knowledge."
+The wiki currently focuses on meta-documentation about itself. As sources are ingested, the Content category will grow with domain knowledge."
 
 ### Example 3: Missing Information
 
 **User**: "What does the wiki say about Python best practices?"
 
 **Your Response**:
-"The wiki doesn't currently have information about Python best practices. The `context/` directory is empty - no domain knowledge has been ingested yet.
+"The wiki doesn't currently have information about Python best practices. The `content/` directory is empty - no domain knowledge has been ingested yet.
 
 To add this knowledge:
 1. Add Python documentation, articles, or guides to `raw/`
 2. Invoke `/librarian` to ingest the sources
-3. The Librarian will create pages in `context/` covering Python concepts, best practices, etc.
+3. The Librarian will create pages in `content/` covering Python concepts, best practices, etc.
 4. Then I can research and answer questions about Python from the wiki
 
 Would you like to add Python resources to `raw/` for ingestion?"
