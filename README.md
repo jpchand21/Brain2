@@ -1,12 +1,12 @@
 # Brain2
 
-A self-maintaining knowledge base that drives work with rich context.
+A template for a self-maintaining knowledge base that drives work with rich context. Copy it and build your own second brain on top.
 
-![The Second Brain in the centre, with branches to the Constitution, the Knowledge Base, the Manager Skills and the planned Output Skills and Agents](.github/second-brain.svg)
+![The Second Brain in the centre, with branches to the Constitution, the Knowledge Base, the Manager Skills and the Output Skills and Agents](.github/second-brain.svg)
 
 ## What this is
 
-Brain2 is a "second brain" for [Claude Code](https://claude.com/claude-code). You feed it source material, and it compiles that material into a wiki of linked pages that it keeps current itself. Skills and agents then read the wiki before they act, so their work starts from everything the system already knows instead of from a blank prompt.
+Brain2 is a template for a "second brain" that runs in [Claude Code](https://claude.com/claude-code). You feed it source material, and it compiles that material into a wiki of linked pages that it keeps current itself. Skills and agents then read the wiki before they act, so their work starts from everything the system already knows instead of from a blank prompt.
 
 It has four parts:
 
@@ -16,13 +16,13 @@ It has four parts:
   - `/architect` owns the structure and the Constitution.
   - `/librarian` ingests sources and maintains the wiki.
   - `/oracle` answers questions from the wiki and never modifies it.
-- **Output skills and agents** (planned): workers that turn wiki knowledge into finished work, such as document writers and CRM updaters. None exist yet.
+- **Output skills and agents**: workers that turn wiki knowledge into finished work, such as document writers and CRM updaters. These are yours to build. What they do depends on your work, so the template leaves them to you.
 
 ## Getting started
 
 You need [Claude Code](https://claude.com/claude-code) installed.
 
-1. **Clone the repo and open it in Claude Code.**
+1. **Make your own copy and open it in Claude Code.** Fork this repo, or clone it and push it to a repository of your own:
 
    ```bash
    git clone https://github.com/jpchand21/Brain2.git
@@ -60,7 +60,7 @@ You need [Claude Code](https://claude.com/claude-code) installed.
    /librarian lint
    ```
 
-6. **Change the system itself.** For a new folder, a new skill or a rule change, go through the Architect so the Constitution stays accurate:
+6. **Make it yours.** For a new folder, a rule change or your own output skills and agents, go through the Architect so the Constitution stays accurate:
 
    ```
    /architect
@@ -81,8 +81,8 @@ Brain2/
         └── decision_log/    # Why the system is built the way it is
 ```
 
-The Constitution also reserves `knowledge_base/outputs/`, `agents/`, `assets/`, `reports/` and `.claude/tasks/` for later use. They are created when first needed.
+The Constitution also sets aside `knowledge_base/outputs/`, `agents/`, `assets/`, `reports/` and `.claude/tasks/` for the output skills and agents you add. They are created when first needed.
 
-## Status
+## Using this template
 
-This is a fresh scaffold. The structure, rules and manager skills are in place, but the wiki holds only pages about the system itself, and no output skills or agents have been built. The first real step is to ingest a source.
+This repo is a starting point, not a product. It gives you the structure, the rules and the three manager skills, with a wiki that holds only pages about the system itself. Everything after that is your own: the sources you ingest, the knowledge that builds up, and the output skills and agents you write for your work. Once you copy it, your version and this one go their separate ways.
