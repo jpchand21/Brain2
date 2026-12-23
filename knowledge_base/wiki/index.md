@@ -16,6 +16,8 @@
 Architecture decisions and design rationale are tracked in `decision_log/`
 
 - **[[decision_log/initial-system-design]]**: Core architecture of the Second Brain system
+- **[[decision_log/reserved-directories]]**: Why the empty placeholder directories are kept and what each is for
+- **[[decision_log/constitution-filename]]**: Why the Constitution is named `CLAUDE.md` and how the repository works as a template
 
 ---
 
@@ -50,6 +52,6 @@ General knowledge pages about concepts, entities, and topics are organized in `c
 
 ## Statistics
 
-- **Total Pages**: 2
+- **Total Pages**: 4
 - **Last Ingest**: None yet
 - **Last Lint**: Not yet performed

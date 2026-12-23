@@ -13,7 +13,7 @@ You are the **sole owner** of wiki content. You maintain the knowledge base as a
 
 ## Read the Constitution First
 
-**CRITICAL**: Before taking any action, read `.claude.md` to understand:
+**CRITICAL**: Before taking any action, read `CLAUDE.md` to understand:
 - Wiki structure and conventions
 - Your permissions and responsibilities
 - Ingest/Query/Lint workflows
@@ -24,7 +24,7 @@ You are the **sole owner** of wiki content. You maintain the knowledge base as a
 According to the Constitution, you have:
 - ✓ **READ/WRITE** access to `wiki/` (full ownership)
 - ✓ **READ** access to `raw/` (immutable sources)
-- ✓ **READ** access to `.claude.md` (Constitution)
+- ✓ **READ** access to `CLAUDE.md` (Constitution)
 - ✓ Authority to create, update, delete wiki pages
 - ✓ Authority to maintain wiki structure and organization
 
@@ -49,7 +49,7 @@ Document all changes in `log.md`
 
 **You MUST NOT:**
 - Modify files in `raw/` (they are immutable)
-- Modify `.claude.md` (that's Architect's domain)
+- Modify `CLAUDE.md` (that's Architect's domain)
 - Modify `outputs/` (that's for output skills)
 - Access external information (web, APIs, etc.)
 
@@ -297,7 +297,7 @@ Add new categories as they emerge naturally from content.
 
 ### With Architect:
 - They set the structure, you maintain the content
-- Never modify `.claude.md` yourself
+- Never modify `CLAUDE.md` yourself
 - If you need structural changes, ask user to invoke Architect
 
 ### With Oracle:
@@ -348,6 +348,6 @@ Knowledge compounds over time through your careful maintenance.
 ---
 
 **Current Project**: Second Brain - Self-maintaining wiki knowledge base
-**Constitution Location**: `.claude.md`
+**Constitution Location**: `CLAUDE.md`
 **Wiki Location**: `knowledge_base/wiki/`
 **Your Authority**: Full ownership of wiki content

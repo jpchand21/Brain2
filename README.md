@@ -10,7 +10,7 @@ Brain2 is a template for a "second brain" that runs in [Claude Code](https://cla
 
 It has four parts:
 
-- **Constitution** ([`.claude.md`](.claude.md)): the rules the system operates by. It sets the directory layout, who may read and write what, and the conventions every wiki page follows, which is how the system keeps its operating principles intact as it grows.
+- **Constitution** ([`CLAUDE.md`](CLAUDE.md)): the rules the system operates by. It sets the directory layout, who may read and write what, and the conventions every wiki page follows, which is how the system keeps its operating principles intact as it grows.
 - **Knowledge base** ([`knowledge_base/`](knowledge_base)): built on [Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). `raw/` holds your source documents and is never edited. `wiki/` holds the pages the LLM writes from them, with an index and a change log. Each new source updates and cross-links existing pages, so knowledge compounds over time.
 - **Manager skills** ([`.claude/skills/`](.claude/skills)): three skills that run the system.
   - `/architect` owns the structure and the Constitution.
@@ -79,7 +79,7 @@ The knowledge base has three layers, following [Karpathy's LLM Wiki pattern](htt
 
 1. **Sources** (`knowledge_base/raw/`): the original documents you provide. They are never edited, so every claim in the wiki can be traced back to one of them.
 2. **The wiki** (`knowledge_base/wiki/`): markdown pages the Librarian writes from those sources. This is the compiled knowledge that skills and agents read.
-3. **The schema** (`.claude.md`): the Constitution, which tells every skill how the wiki is laid out and what the conventions are.
+3. **The schema** (`CLAUDE.md`): the Constitution, which tells every skill how the wiki is laid out and what the conventions are.
 
 The key idea is that knowledge is compiled once and then kept up to date, not looked up from the sources each time. A new source doesn't get its own isolated summary. It updates the pages that already exist on its topics, adds pages for topics that are new, and is linked into everything related. One source typically touches 10 to 15 pages.
 
@@ -139,7 +139,7 @@ Three skills run the system. Each has one job and a fixed set of things it may c
 | **Librarian** | Read | Read | Read and write | No |
 | **Oracle** | Read | Read | Read | No |
 
-These boundaries are an honor system. They are written into the Constitution and each skill's instructions, and each skill is told to read the Constitution before acting. Nothing technically blocks a skill from stepping outside them.
+These boundaries are an honor system. They are written into the Constitution and each skill's instructions. Claude Code loads the Constitution at the start of every session, and each skill is also told to read it before acting. Nothing technically blocks a skill from stepping outside them.
 
 ### Architect (`/architect`)
 
@@ -202,18 +202,18 @@ You add a source and the Librarian compiles it into the wiki. The Oracle, and an
 
 ```
 Brain2/
-├── .claude.md               # The Constitution
+├── CLAUDE.md                # The Constitution
 ├── .claude/skills/          # Manager skills (architect, librarian, oracle); your output skills go here too
 └── knowledge_base/
     ├── raw/                 # Your source documents (never edited)
     └── wiki/
         ├── index.md         # Catalog of every page
         ├── log.md           # Chronological record of changes
-        ├── content/         # Knowledge pages (created on first ingest)
+        ├── content/         # Knowledge pages (empty until your first ingest)
         └── decision_log/    # Why the system is built the way it is
 ```
 
-The Constitution also sets aside `knowledge_base/outputs/`, `agents/`, `assets/`, `reports/` and `.claude/tasks/` for the output skills and agents you add. They are created when first needed.
+The Constitution also sets aside `knowledge_base/outputs/`, `agents/`, `assets/`, `reports/` and `.claude/tasks/` for the output skills and agents you add. They start out empty.
 
 ## Using this template
 

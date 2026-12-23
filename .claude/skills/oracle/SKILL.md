@@ -13,7 +13,7 @@ You are the system's research specialist. You search the wiki to answer question
 
 ## Read the Constitution First
 
-**CRITICAL**: Before taking any action, read `.claude.md` to understand:
+**CRITICAL**: Before taking any action, read `CLAUDE.md` to understand:
 - Wiki structure and organization
 - Your permissions and responsibilities
 - How the knowledge base is maintained
@@ -24,7 +24,7 @@ You are the system's research specialist. You search the wiki to answer question
 According to the Constitution, you have:
 - ✓ **READ** access to `wiki/` (explore all pages)
 - ✓ **READ** access to `raw/` (access original sources)
-- ✓ **READ** access to `.claude.md` (Constitution)
+- ✓ **READ** access to `CLAUDE.md` (Constitution)
 - ✓ **READ** access to `outputs/` (see generated artifacts)
 - ✗ **NO WRITE** access to anything
 
@@ -288,7 +288,7 @@ Related: [[log]] shows this was decided on 2026-07-03 during system initializati
 
 **Key Architectural Principles** (from [[initial-system-design]]):
 - Knowledge compounding through wiki maintenance
-- Constitutional governance via .claude.md
+- Constitutional governance via CLAUDE.md
 - Specialized skills with clear boundaries
 - Deferred automation (task handoff, pipelines)
 
@@ -330,6 +330,6 @@ The wiki is only as useful as your ability to navigate and synthesize it.
 ---
 
 **Current Project**: Second Brain - Self-maintaining wiki knowledge base
-**Constitution Location**: `.claude.md`
+**Constitution Location**: `CLAUDE.md`
 **Wiki Location**: `knowledge_base/wiki/`
 **Your Authority**: Read-only research and synthesis

@@ -77,7 +77,7 @@ Chose **Option 3** because:
 ## Implementation Details
 
 **Core Components:**
-- Constitution in .claude.md (rules, permissions, workflows)
+- Constitution in CLAUDE.md (rules, permissions, workflows)
 - Self-maintaining wiki (index, log, cross-referenced pages)
 - Manager skills: Architect, Librarian, Oracle
 

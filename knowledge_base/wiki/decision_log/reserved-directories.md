@@ -79,6 +79,9 @@ Directories" with its intended purpose and boundary contrasts:
   trends, ingest coverage). Contrast with `outputs/`, which is produced *for the
   user* rather than *about the system*.
 
+Each directory holds a `.gitkeep` file so that it exists in a fresh copy of the
+repository (git does not track empty directories).
+
 Until activated, these hold only the default READ permission; the Architect defines
 concrete permissions when each is brought into use.
 
@@ -93,15 +96,14 @@ concrete permissions when each is brought into use.
 **Negative:**
 - Empty directories persist until their features are built
 
-**Neutral:**
-- README remains a placeholder (intentionally deferred by user)
-
 ---
 
 ## Related Decisions
 
 - [[decision_log/initial-system-design]]: Deferred autonomous agents, task handoff,
   and output/analysis capabilities — this decision reserves their filesystem homes.
+- [[decision_log/constitution-filename]]: Added the `.gitkeep` files that keep these
+  directories present in a copy.
 
 ---
 
