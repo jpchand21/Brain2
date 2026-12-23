@@ -20,7 +20,7 @@ It has four parts:
 
 ## Getting started
 
-You need [Claude Code](https://claude.com/claude-code) installed.
+You need [Claude Code](https://claude.com/claude-code), either in the Claude desktop app or as the command-line tool.
 
 1. **Make your own copy and open it in Claude Code.** Fork this repo, or clone it and push it to a repository of your own:
 
@@ -28,17 +28,24 @@ You need [Claude Code](https://claude.com/claude-code) installed.
    git clone https://github.com/jpchand21/Brain2.git
    ```
 
-   ```bash
-   cd Brain2
-   ```
+   Then open the folder in one of two ways:
 
-   ```bash
-   claude
-   ```
+   - **Claude desktop app** (easier): open the Code tab and choose the `Brain2` folder.
+   - **Command line**: start Claude Code from inside the folder.
 
-   The three manager skills load automatically from `.claude/skills/`.
+     ```bash
+     cd Brain2
+     ```
+
+     ```bash
+     claude
+     ```
+
+   Either way, the three manager skills load automatically from `.claude/skills/`.
 
 2. **Add a source.** Put an article, a set of notes or any other document in `knowledge_base/raw/`.
+
+   Adding files by hand is the simplest way to start. You can also build automatic ingestion from wherever your material lives, such as Google Drive, using an MCP connector or another automated method that delivers new documents to `raw/` and triggers the Librarian.
 
 3. **Ingest it.** Ask the Librarian to process the file:
 
