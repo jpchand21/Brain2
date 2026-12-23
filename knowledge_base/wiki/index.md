@@ -1,7 +1,7 @@
 # Wiki Index
 
 **Purpose**: Master catalog of all wiki pages with one-line summaries
-**Last Updated**: 2026-07-03
+**Last Updated**: 2026-12-23
 
 ---
 
@@ -19,9 +19,9 @@ Architecture decisions and design rationale are tracked in `decision_log/`
 
 ---
 
-## Context
+## Content
 
-General knowledge pages about concepts, entities, and topics are organized in `context/`
+General knowledge pages about concepts, entities, and topics are organized in `content/`
 
 *No pages yet - will be populated as sources are ingested*
 
@@ -43,7 +43,7 @@ General knowledge pages about concepts, entities, and topics are organized in `c
 **Categories:**
 - **System & Meta**: Files about the wiki itself
 - **Decision Log**: Architectural decisions and rationale
-- **Context**: General knowledge (concepts, entities, topics)
+- **Content**: General knowledge (concepts, entities, topics)
 - More categories will emerge as content grows
 
 ---

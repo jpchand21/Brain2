@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 660" width="1080" height="660" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Second Brain system overview</title>
+  <desc id="desc">The Second Brain sits in the middle. Four branches lead from its corners to the Constitution (top left), the Knowledge Base (top right), the Manager Skills (bottom left) and the Output Skills and Agents you build (bottom right).</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1078" height="658" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Branches from the corners of the centre box -->
+  <g stroke="#64748b" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <path d="M410 285 L383 226"/>
+    <path d="M670 285 L697 226"/>
+    <path d="M410 375 L383 434"/>
+    <path d="M670 375 L697 434"/>
+  </g>
+
+  <!-- Centre -->
+  <rect x="410" y="285" width="260" height="90" rx="12" fill="#0f172a"/>
+  <text x="540" y="324" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Second Brain</text>
+  <text x="540" y="350" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Self-maintaining knowledge base</text>
+
+  <!-- Top left: Constitution -->
+  <g>
+    <rect x="30" y="30" width="350" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="30" y="30" width="350" height="8" rx="4" fill="#4f46e5"/>
+    <text x="54" y="76" font-size="20" font-weight="700" fill="#4338ca">Constitution</text>
+    <g font-size="15" fill="#1e293b">
+      <text x="54" y="112">•  The rules the system operates by</text>
+      <text x="54" y="140">•  Keeps its operating principles intact</text>
+      <text x="54" y="168">•  Sets who can read and write what</text>
+    </g>
+  </g>
+
+  <!-- Top right: Knowledge Base -->
+  <g>
+    <rect x="700" y="30" width="350" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="700" y="30" width="350" height="8" rx="4" fill="#0f766e"/>
+    <text x="724" y="76" font-size="20" font-weight="700" fill="#0f766e">Knowledge Base</text>
+    <g font-size="15" fill="#1e293b">
+      <text x="724" y="112">•  Karpathy's LLM Wiki pattern</text>
+      <text x="724" y="140">•  <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">raw/</tspan>  immutable source documents</text>
+      <text x="724" y="168">•  <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">wiki/</tspan>  linked pages the LLM writes</text>
+      <text x="724" y="196">•  Index and log keep it navigable</text>
+    </g>
+  </g>
+
+  <!-- Bottom left: Manager Skills -->
+  <g>
+    <rect x="30" y="440" width="350" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="30" y="440" width="350" height="8" rx="4" fill="#b45309"/>
+    <text x="54" y="486" font-size="20" font-weight="700" fill="#b45309">Manager Skills</text>
+    <g font-size="15" fill="#1e293b">
+      <text x="54" y="522">•  <tspan font-weight="600">Architect</tspan>: structure and governance</text>
+      <text x="54" y="550">•  <tspan font-weight="600">Librarian</tspan>: builds and tends the wiki</text>
+      <text x="54" y="578">•  <tspan font-weight="600">Oracle</tspan>: answers from the wiki</text>
+    </g>
+  </g>
+
+  <!-- Bottom right: Output Skills / Agents -->
+  <g>
+    <rect x="700" y="440" width="350" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="700" y="440" width="350" height="8" rx="4" fill="#be185d"/>
+    <text x="724" y="486" font-size="20" font-weight="700" fill="#be185d">Output Skills / Agents</text>
+    <g font-size="15" fill="#1e293b">
+      <text x="724" y="522">•  Document writers</text>
+      <text x="724" y="550">•  CRM updaters</text>
+      <text x="724" y="578">•  Whatever else your work calls for</text>
+    </g>
+  </g>
+</svg>

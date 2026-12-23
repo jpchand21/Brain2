@@ -148,12 +148,12 @@ Source: `raw/react-documentation.md`
 1. Read documentation thoroughly
 2. Identify topics: React Hooks, useState, useEffect, component lifecycle, JSX, etc.
 3. Check index: some pages exist (react.md), others don't
-4. Update `context/react.md` with new info about latest version
-5. Create `context/react-hooks.md` (new concept)
-6. Create `context/usestate-hook.md` (new entity)
-7. Create `context/useeffect-hook.md` (new entity)
+4. Update `content/react.md` with new info about latest version
+5. Create `content/react-hooks.md` (new concept)
+6. Create `content/usestate-hook.md` (new entity)
+7. Create `content/useeffect-hook.md` (new entity)
 8. Add cross-references: hooks ↔ useState ↔ useEffect ↔ react
-9. Update index.md with new pages in "Context" category
+9. Update index.md with new pages in "Content" category
 10. Add log entry documenting the ingest
 
 ## 2. QUERY - Answer Questions Using Wiki
@@ -191,7 +191,7 @@ If wiki lacks information on the topic:
 **User**: "What does the wiki say about React hooks?"
 
 **Your Process:**
-1. Check index.md - find `context/react-hooks.md` exists
+1. Check index.md - find `content/react-hooks.md` exists
 2. Read that page and related pages (useState, useEffect)
 3. Synthesize answer citing pages: "According to [[react-hooks]], React hooks are... [[usestate-hook]] specifically handles..."
 4. Mention related concepts: "Related: [[component-lifecycle]], [[jsx]]"
@@ -289,7 +289,7 @@ After reporting, ask user if you should fix issues automatically or if they want
 Current categories:
 - **System & Meta**: Files about the wiki itself
 - **Decision Log**: Architectural decisions
-- **Context**: General knowledge pages
+- **Content**: General knowledge pages
 
 Add new categories as they emerge naturally from content.
 

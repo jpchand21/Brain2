@@ -112,7 +112,7 @@ Chose **Option 3** because:
 
 - Skills vs Agent Files: Choose skills for simplicity
 - Task Handoff: Deferred for future implementation
-- Wiki Structure: Follow Karpathy pattern with context/, decision_log/
+- Wiki Structure: Follow Karpathy pattern with content/, decision_log/
 
 ---
 

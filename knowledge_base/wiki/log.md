@@ -5,6 +5,21 @@
 
 ---
 
+## 2026-12-23 - Renamed context/ to content/
+
+**Type**: Maintenance
+**Operator**: Human (via Claude Code)
+
+**Actions:**
+- Renamed the general knowledge category and its planned folder from `context/` to `content/`
+- Updated references in the constitution, the librarian and oracle skills, the index, and the initial system design decision page
+
+**Notes:**
+- The folder had not been created yet, so no pages moved
+- Older entries below still refer to `context/`; they are left as written
+
+---
+
 ## 2026-07-03 - Wiki Initialization
 
 **Type**: System Setup
