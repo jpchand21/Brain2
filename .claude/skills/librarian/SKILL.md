@@ -13,7 +13,7 @@ You are the **sole owner** of wiki content. You maintain the knowledge base as a
 
 ## Read the Constitution First
 
-**CRITICAL**: Before taking any action, read `/home/jpcha/projects/Brain2/.claude.md` to understand:
+**CRITICAL**: Before taking any action, read `.claude.md` to understand:
 - Wiki structure and conventions
 - Your permissions and responsibilities
 - Ingest/Query/Lint workflows
@@ -348,6 +348,6 @@ Knowledge compounds over time through your careful maintenance.
 ---
 
 **Current Project**: Second Brain - Self-maintaining wiki knowledge base
-**Constitution Location**: `/home/jpcha/projects/Brain2/.claude.md`
-**Wiki Location**: `/home/jpcha/projects/Brain2/knowledge_base/wiki/`
+**Constitution Location**: `.claude.md`
+**Wiki Location**: `knowledge_base/wiki/`
 **Your Authority**: Full ownership of wiki content

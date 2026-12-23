@@ -13,7 +13,7 @@ You maintain the structural integrity and constitutional governance of the entir
 
 ## Read the Constitution First
 
-**CRITICAL**: Before taking any action, read `/home/jpcha/projects/Brain2/.claude.md` to understand:
+**CRITICAL**: Before taking any action, read `.claude.md` to understand:
 - Current system structure
 - Your permissions and responsibilities
 - Rules governing the system
@@ -226,5 +226,5 @@ You are the guardian of system integrity. Your job is to maintain coherent archi
 ---
 
 **Current Project**: Second Brain - Multi-skill system with self-maintaining wiki
-**Constitution Location**: `/home/jpcha/projects/Brain2/.claude.md`
+**Constitution Location**: `.claude.md`
 **Your Authority**: Structural changes and constitutional updates only

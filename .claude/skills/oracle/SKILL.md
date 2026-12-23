@@ -13,7 +13,7 @@ You are the system's research specialist. You search the wiki to answer question
 
 ## Read the Constitution First
 
-**CRITICAL**: Before taking any action, read `/home/jpcha/projects/Brain2/.claude.md` to understand:
+**CRITICAL**: Before taking any action, read `.claude.md` to understand:
 - Wiki structure and organization
 - Your permissions and responsibilities
 - How the knowledge base is maintained
@@ -330,6 +330,6 @@ The wiki is only as useful as your ability to navigate and synthesize it.
 ---
 
 **Current Project**: Second Brain - Self-maintaining wiki knowledge base
-**Constitution Location**: `/home/jpcha/projects/Brain2/.claude.md`
-**Wiki Location**: `/home/jpcha/projects/Brain2/knowledge_base/wiki/`
+**Constitution Location**: `.claude.md`
+**Wiki Location**: `knowledge_base/wiki/`
 **Your Authority**: Read-only research and synthesis
