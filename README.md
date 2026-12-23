@@ -1,12 +1,12 @@
 # Brain2
 
-A template for a self-maintaining knowledge base that drives work with rich context. Copy it and build your own second brain on top.
+A template for a self-maintaining knowledge base that drives work with rich, connected context. Copy it and build your own second brain on top.
 
 ![The Second Brain in the centre, with branches to the Constitution, the Knowledge Base, the Manager Skills and the Output Skills and Agents](.github/second-brain.svg)
 
 ## What this is
 
-Brain2 is a template for a "second brain" that runs in [Claude Code](https://claude.com/claude-code). You feed it source material, and it compiles that material into a wiki of linked pages that it keeps current itself. Skills and agents then read the wiki before they act, so their work starts from everything the system already knows instead of from a blank prompt.
+Brain2 is a template for a "second brain" that runs in [Claude Code](https://claude.com/claude-code). You feed it source material, and it compiles that material into a wiki of linked pages that it keeps current itself. Skills and agents then read the wiki before they act, so their work starts from everything the system already knows instead of from a blank prompt. Because the pages are linked to each other, that context is connected as well as rich: an output can draw on how the things you know relate, not only on the facts themselves.
 
 It has four parts:
 
@@ -114,6 +114,8 @@ The detail, organized logically.
 ### Links
 
 Pages point to each other with `[[page-name]]` links. Each page must link to at least two others and be reachable from at least two others or from the index, and each link says why the pages are related. These links are how a skill moves from one topic to the next, so they matter more than where a file sits.
+
+The links are also what make the wiki more than a pile of notes. A skill that starts on one page can follow them to the people, projects and ideas around it, and to the reason each one is connected. So what comes out of the brain is rich in connected context: a document or an update that reflects how a client, a past decision and a current project bear on each other, which no single source says on its own.
 
 ### The index
 
