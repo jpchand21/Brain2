@@ -78,7 +78,7 @@ You need [Claude Code](https://claude.com/claude-code), either in the Claude des
 ```
 Brain2/
 ├── .claude.md               # The Constitution
-├── .claude/skills/          # Manager skills: architect, librarian, oracle
+├── .claude/skills/          # Manager skills (architect, librarian, oracle); your output skills go here too
 └── knowledge_base/
     ├── raw/                 # Your source documents (never edited)
     └── wiki/
@@ -93,3 +93,6 @@ The Constitution also sets aside `knowledge_base/outputs/`, `agents/`, `assets/`
 ## Using this template
 
 This repo is a starting point, not a product. It gives you the structure, the rules and the three manager skills, with a wiki that holds only pages about the system itself. Everything after that is your own: the sources you ingest, the knowledge that builds up, and the output skills and agents you write for your work. Once you copy it, your version and this one go their separate ways.
+
+> [!TIP]
+> **The best way to make this your own is to have Claude do it with you.** Open a conversation with `/architect`, describe what you want your second brain to do, and go back and forth until you have a plan you both agree on before anything is changed. Let the Architect draft that plan for you, then have it carry the plan out.
