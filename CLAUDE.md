@@ -17,7 +17,7 @@ This project implements a **Software 2.0** knowledge management and automation s
 
 ```
 Brain2/
-├── .claude.md                    # This file - The Constitution
+├── CLAUDE.md                     # This file - The Constitution
 ├── knowledge_base/
 │   ├── raw/                      # Immutable source documents
 │   │   └── _initialprompt.md    # System design document
@@ -39,7 +39,7 @@ Brain2/
 - `raw/` - READ ONLY for all skills except Architect (who may organize)
 - `wiki/` - READ/WRITE for Librarian, READ ONLY for others
 - `outputs/` - READ/WRITE for output skills (future), READ ONLY for others
-- `.claude.md` - READ/WRITE for Architect only, READ ONLY for others
+- `CLAUDE.md` - READ/WRITE for Architect only, READ ONLY for others
 
 **Reserved Placeholder Directories:**
 
@@ -70,7 +70,7 @@ each is brought into use.
 
 ### 3.1 Write Permissions Matrix
 
-| Skill | .claude.md | raw/ | wiki/ | outputs/ | Structure |
+| Skill | CLAUDE.md | raw/ | wiki/ | outputs/ | Structure |
 |-------|-----------|------|-------|----------|-----------|
 | **Architect** | ✓ | organize | READ | READ | ✓ modify |
 | **Librarian** | READ | READ | ✓ | READ | - |
@@ -131,7 +131,7 @@ each is brought into use.
 - System-level decisions required
 
 **Capabilities:**
-- Modify .claude.md (this file)
+- Modify CLAUDE.md (this file)
 - Restructure directories
 - Enable/disable other skills
 - Resolve edge cases not covered by rules
@@ -337,6 +337,6 @@ Run periodically to maintain wiki health:
 - External integrations and data sources
 
 **Version**: 1.0 - Initial Constitution
-**Last Updated**: 2026-07-03
+**Last Updated**: 2026-12-23
 **Next Review**: As needed when adding new skills or capabilities
 

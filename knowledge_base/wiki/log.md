@@ -5,6 +5,30 @@
 
 ---
 
+## 2026-12-23 - Constitution renamed to CLAUDE.md; template cleanup
+
+**Type**: Maintenance
+**Operator**: Human (via Claude Code)
+
+**Actions:**
+- Renamed the Constitution from `.claude.md` to `CLAUDE.md` so Claude Code loads it in every session
+- Removed the personal settings file from the repository and added a `.gitignore`
+- Added `.gitkeep` files so the reserved directories, `outputs/` and `wiki/content/` exist in a fresh copy
+- Replaced machine-specific paths in the manager skills with repo-relative ones
+
+**Pages Created:**
+- decision_log/constitution-filename.md: Records the rename and the template cleanup
+
+**Pages Updated:**
+- index.md: Listed all decision log pages and corrected the page count
+- decision_log/reserved-directories.md: Noted the `.gitkeep` files and removed an outdated remark about the README
+- decision_log/initial-system-design.md: Constitution filename
+
+**Notes:**
+- Older entries below still refer to `.claude.md`; they are left as written
+
+---
+
 ## 2026-12-23 - Renamed context/ to content/
 
 **Type**: Maintenance
