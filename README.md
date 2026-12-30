@@ -221,3 +221,7 @@ This repo is a starting point, not a product. It gives you the structure, the ru
 
 > [!TIP]
 > **The best way to make this your own is to have Claude do it with you.** Open a conversation with `/architect`, describe what you want your second brain to do, and go back and forth until you have a plan you both agree on before anything is changed. Let the Architect draft that plan for you, then have it carry the plan out.
+
+## License
+
+The template is available under the [MIT License](LICENSE): you can use, change and share it, including for commercial work, as long as you keep the license notice. It covers the template only. The sources, wiki pages and skills you add to your own copy are yours.
