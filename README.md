@@ -1,4 +1,4 @@
-# Brain2
+# Second Brain for Claude Code
 
 A template for a self-maintaining knowledge base that drives work with rich, connected context. Copy it and build your own second brain on top.
 
@@ -6,7 +6,7 @@ A template for a self-maintaining knowledge base that drives work with rich, con
 
 ## What this is
 
-Brain2 is a template for a "second brain" that runs in [Claude Code](https://claude.com/claude-code). You feed it source material, and it compiles that material into a wiki of linked pages that it keeps current itself. Skills and agents then read the wiki before they act, so their work starts from everything the system already knows instead of from a blank prompt. Because the pages are linked to each other, that context is connected as well as rich: an output can draw on how the things you know relate, not only on the facts themselves.
+This is a template for a "second brain" that runs in [Claude Code](https://claude.com/claude-code). You feed it source material, and it compiles that material into a wiki of linked pages that it keeps current itself. Skills and agents then read the wiki before they act, so their work starts from everything the system already knows instead of from a blank prompt. Because the pages are linked to each other, that context is connected as well as rich: an output can draw on how the things you know relate, not only on the facts themselves.
 
 It has four parts:
 
@@ -25,16 +25,16 @@ You need [Claude Code](https://claude.com/claude-code), either in the Claude des
 1. **Make your own copy and open it in Claude Code.** Fork this repo, or clone it and push it to a repository of your own:
 
    ```bash
-   git clone https://github.com/jpchand21/Brain2.git
+   git clone https://github.com/jpchand21/second_brain_claude_code.git
    ```
 
    Then open the folder in one of two ways:
 
-   - **Claude desktop app** (easier): open the Code tab and choose the `Brain2` folder.
+   - **Claude desktop app** (easier): open the Code tab and choose the `second_brain_claude_code` folder.
    - **Command line**: start Claude Code from inside the folder.
 
      ```bash
-     cd Brain2
+     cd second_brain_claude_code
      ```
 
      ```bash
@@ -201,7 +201,7 @@ You add a source and the Librarian compiles it into the wiki. The Oracle, and an
 ## Repository layout
 
 ```
-Brain2/
+second_brain_claude_code/
 ├── CLAUDE.md                # The Constitution
 ├── .claude/skills/          # Manager skills (architect, librarian, oracle); your output skills go here too
 └── knowledge_base/

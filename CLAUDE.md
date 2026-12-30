@@ -16,7 +16,7 @@ This project implements a **Software 2.0** knowledge management and automation s
 ## 2. Directory Structure
 
 ```
-Brain2/
+second_brain_claude_code/
 ├── CLAUDE.md                     # This file - The Constitution
 ├── knowledge_base/
 │   ├── raw/                      # Immutable source documents
