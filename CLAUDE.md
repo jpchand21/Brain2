@@ -116,6 +116,31 @@ each is brought into use.
 - Acts as thought partner using wiki knowledge
 - READ ONLY - never modifies wiki (requests Librarian updates if needed)
 
+### 3.4 Saving to GitHub
+
+Applies when this second brain is kept in its owner's own GitHub repository. `main` is
+the single source of truth: everyone starts from it, and finished work goes back to it.
+
+1. **Start current**: before changing anything, fetch `main` and bring its latest
+   changes into your working copy.
+2. **Knowledge goes straight to `main`**: when a task that changes `knowledge_base/` is
+   finished, commit it and push it to `main` (`git push origin HEAD:main`). Do not leave
+   it on a feature branch or open a pull request. This is the owner's standing, explicit
+   permission to push to `main`, including in cloud sessions that start on another
+   branch.
+3. **Rules go through a pull request**: changes to `CLAUDE.md` or `.claude/` affect
+   everyone, so push them to a branch and ask before opening a pull request. If a task
+   changes both, save the knowledge to `main` and the rules to the branch.
+4. **If the push is rejected**, someone else saved first. Fetch `main`, merge it, and
+   keep both sides: every entry in `log.md` and every page in `index.md`. Then push
+   again. Never force-push.
+5. **Say where it went**: finish by telling the user whether the changes are on `main`.
+   If they could not be pushed, say so plainly.
+
+**Exceptions**: with no GitHub repository, there is nothing to push. In the public
+template itself (`jpchand21/Brain2`), never push to `main`: use a branch and a pull
+request, and never add personal material.
+
 ---
 
 ## 4. Manager Skills Documentation
@@ -271,6 +296,7 @@ each is brought into use.
 5. Update index.md with new pages
 6. Add entry to log.md documenting the ingest
 7. If contradictions found, flag prominently on affected pages
+8. Save the result as described in section 3.4
 
 ### 5.6 Lint Checklist
 
@@ -336,7 +362,7 @@ Run periodically to maintain wiki health:
 - Agent state and memory beyond wiki
 - External integrations and data sources
 
-**Version**: 1.0 - Initial Constitution
-**Last Updated**: 2026-12-23
+**Version**: 1.1 - Added section 3.4, Saving to GitHub
+**Last Updated**: 2026-12-31
 **Next Review**: As needed when adding new skills or capabilities
 

@@ -20,48 +20,81 @@ It has four parts:
 
 ## Getting started
 
-You need [Claude Code](https://claude.com/claude-code), either in the Claude desktop app or as the command-line tool. Claude Code comes with paid Claude plans, not the free one.
+You need a paid Claude plan, because [Claude Code](https://claude.com/claude-code) isn't included in the free one. Then choose where your second brain will live:
 
-1. **Make your own private copy and open it in Claude Code.** There are two ways to get a copy:
+| | [On your computer](#option-a-on-your-computer) | [GitHub and the cloud](#option-b-github-and-cloud-sessions) |
+|---|---|---|
+| **Best for** | Personal or private material | A team working on one second brain |
+| **Your files are kept** | Only on your computer, unless you back them up elsewhere | In a private GitHub repository |
+| **Claude works** | On your computer | In a cloud session, on a copy of the repository |
+| **Version history** | Only if you set it up | Yes, every change is recorded and can be undone |
+| **You need** | The Claude desktop app or the command line | A GitHub account; nothing to install |
 
-   - **With GitHub** (recommended, because your work is backed up online): on [this repo's page](https://github.com/jpchand21/Brain2), click **Use this template**, then **Create a new repository**, and choose **Private**. Then clone your new repository, using your own username and repository name:
+> [!NOTE]
+> Working on your computer keeps your files off GitHub and off cloud machines, but Claude still has to read a file to work with it, and what it reads is sent to Anthropic. Check the privacy settings on your Claude account, and leave out anything you wouldn't want to send. For company material, use your company's Claude plan.
 
-     ```bash
-     git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-     ```
+### Option A: On your computer
 
-   - **Without GitHub**: on the same page, click **Code**, then **Download ZIP**, and unzip it. Your copy stays on your computer, so back it up yourself.
+1. **Download a copy.** On [this repo's page](https://github.com/jpchand21/Brain2), click **Code**, then **Download ZIP**, and unzip it somewhere you'll find it again.
+2. **Open it in Claude Code**, in one of two ways:
 
-   > ⚠️ **Don't use Fork for a second brain you'll put real notes in.** A fork of a public repository is always public, so anything you push to it can be read by anyone.
-
-   Then open your copy's folder in one of two ways:
-
-   - **Claude desktop app** (easier): open the Code tab and choose the folder.
+   - **Claude desktop app** (easier): open the Code tab, choose to work locally instead of in the cloud, and select the folder.
    - **Command line**: go to the folder and start Claude Code.
 
      ```bash
-     cd YOUR-REPO
+     cd path/to/your-folder
      ```
 
      ```bash
      claude
      ```
 
-   Either way, the three manager skills load automatically from `.claude/skills/`.
+3. **Back it up.** This folder is the only copy of your second brain, so include it in your normal backups.
 
-2. **Add a source.** Put an article, a set of notes or any other document in `knowledge_base/raw/`.
+You're set up. Skip ahead to [Using your second brain](#using-your-second-brain).
 
-   Adding files by hand is the simplest way to start. You can also build automatic ingestion from wherever your material lives, such as Google Drive, using an MCP connector or another automated method that delivers new documents to `raw/` and triggers the Librarian.
+### Option B: GitHub and cloud sessions
 
-3. **Ingest it.** Ask the Librarian to process the file:
+> [!WARNING]
+> **Don't use GitHub's Fork button for this.** A fork of a public repository is always public, so anyone could read the notes you add. Step 1 gives you a private copy instead.
+
+If you're setting this up for a team, one person does steps 1 and 2, and then everyone does steps 3 and 4 with their own Claude and GitHub accounts. If you're working alone, skip step 2.
+
+1. **Create a private repository.** On [this repo's page](https://github.com/jpchand21/Brain2), click **Use this template**, then **Create a new repository**, and choose **Private**.
+2. **Invite your team.** In the new repository on GitHub, open **Settings**, then **Collaborators**, and add each person.
+3. **Connect Claude to GitHub.** Go to [claude.ai/code](https://claude.ai/code), sign in, and follow the prompts to sign in to GitHub and install the Claude GitHub App. Claude needs the app to open a private repository. When GitHub asks which repositories it can use, you can pick just this one.
+
+   On a Claude Team or Enterprise plan, an owner may first have to turn on the GitHub connector under **Organization settings > Connectors**. If the repository belongs to a GitHub organization, one of its owners may have to approve the app.
+
+4. **Check that it works.** Start a cloud session: at [claude.ai/code](https://claude.ai/code), choose your repository in the selector by the message box, then send this message:
+
+   ```
+   /oracle what is in this wiki?
+   ```
+
+   It should tell you that the wiki only has pages about the system itself so far.
+
+## Using your second brain
+
+These steps work the same way in both options, except where noted. The three manager skills load automatically from `.claude/skills/`.
+
+1. **Add a source.** Put an article, a set of notes or any other document in `knowledge_base/raw/`.
+
+   - **On your computer**: copy the file into the folder.
+   - **In the cloud**: open that folder in your repository on GitHub, click **Add file**, then **Upload files**, and commit to `main`. Then start a new cloud session, so that Claude sees the file.
+
+2. **Ingest it.** Ask the Librarian to process the file:
 
    ```
    /librarian ingest knowledge_base/raw/my-notes.md
    ```
 
-   It writes or updates pages under `knowledge_base/wiki/content/`, links them to related pages, and records the change in `index.md` and `log.md`.
+   It writes or updates pages under `knowledge_base/wiki/content/`, links them to related pages, and records the change in `index.md` and `log.md`. To check that it worked, open `knowledge_base/wiki/index.md`: your new pages should be listed there.
 
-   To check that it worked, open `knowledge_base/wiki/index.md`. Your new pages should be listed there.
+3. **Save the changes.**
+
+   - **On your computer**: there's nothing to do. The files in your folder are already updated.
+   - **In the cloud**: Claude saves finished knowledge straight to `main`, the shared version that every new session starts from. There's no pull request to open. It should tell you when it's done. If it says the changes are on another branch, reply "push this to main".
 
 4. **Ask questions.** The Oracle answers from the wiki and cites the pages it used:
 
@@ -80,6 +113,17 @@ You need [Claude Code](https://claude.com/claude-code), either in the Claude des
    ```
    /architect
    ```
+
+Once you're comfortable adding files by hand, you can automate it. Material from somewhere like Google Drive can be delivered to `raw/` through an MCP connector or another automated method, which then triggers the Librarian.
+
+### Working as a team
+
+- **`main` is the single source of truth.** Everyone's sessions start from it and save back to it, and GitHub keeps the full history. To undo something, ask Claude to revert it.
+- **Rule changes get a second look.** Changes to the Constitution or the skills affect everyone, so Claude puts those on a branch for a pull request instead. If you'd rather review everything, or nothing, ask the Architect to change the rule.
+- **Try not to ingest at the same moment.** Every ingest updates `index.md` and `log.md`. If two people overlap, Claude combines both sets of changes, but taking turns is safer.
+- **Choose one person to look after the wiki**, who runs a lint now and then and settles any contradictions it finds.
+- **Assume everyone sees everything.** Anyone with access to the repository can read all of it, so leave out anything that only some of the team should see.
+- **Mix local and cloud if you like.** Someone who prefers their own computer can clone the repository and work there. The same rule applies: Claude gets the latest version first, and saves back to `main`.
 
 ## How the knowledge base works
 
@@ -223,7 +267,7 @@ Brain2/
 
 The Constitution also sets aside `knowledge_base/outputs/`, `agents/`, `assets/`, `reports/` and `.claude/tasks/` for the output skills and agents you add. They start out empty.
 
-## Using this template
+## About this template
 
 This repo is a starting point, not a product. It gives you the structure, the rules and the three manager skills, with a wiki that holds only pages about the system itself. Everything after that is your own: the sources you ingest, the knowledge that builds up, and the output skills and agents you write for your work. Once you copy it, your version and this one go their separate ways.
 

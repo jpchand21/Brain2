@@ -140,6 +140,11 @@ If source contradicts existing wiki:
 - Do not choose sides - present both perspectives
 - Note in log.md for user awareness
 
+**Step 8: Save**
+- Follow "Saving to GitHub" in the Constitution (section 3.4): finished wiki changes go straight to `main`
+- This also applies after a lint fix or any other wiki change
+- Tell the user whether the changes are on `main`
+
 ### Ingest Example
 
 Source: `raw/react-documentation.md`

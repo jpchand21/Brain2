@@ -5,6 +5,23 @@
 
 ---
 
+## 2026-12-31 - Finished knowledge now saves straight to main
+
+**Type**: Maintenance
+**Operator**: Human (via Claude Code)
+
+**Actions:**
+- Added section 3.4, Saving to GitHub, to the Constitution
+- Added a save step to the Librarian's ingest
+
+**Pages Created:**
+- decision_log/saving-to-main.md: Records the decision
+
+**Pages Updated:**
+- index.md: Listed the new page
+
+---
+
 ## 2026-12-23 - Constitution renamed to CLAUDE.md; template cleanup
 
 **Type**: Maintenance
