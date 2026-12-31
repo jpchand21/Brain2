@@ -32,8 +32,8 @@ Then choose where your second brain will live:
 | **Best for** | Personal or private material | A team working on one second brain |
 | **Your files are kept** | Only on your computer, unless you back them up elsewhere | In a private GitHub repository |
 | **Claude works** | On your computer | In a cloud session, on a copy of the repository |
-| **Version history** | Only if you set it up | Yes, every change is recorded and can be undone |
-| **You need** | The Claude desktop app or the command line | A GitHub account; nothing to install |
+| **Version history** | Only if you set it up, for example [with GitHub](#optional-keep-version-history-on-github) | Yes, every change is recorded and can be undone |
+| **You need** | The Claude desktop app or the command line | A GitHub account, a Claude subscription, and a browser, the Claude desktop app or the command line |
 
 > [!NOTE]
 > Working on your computer keeps your files off GitHub and off cloud machines, but Claude still has to read a file to work with it, and what it reads is sent to Anthropic. Check the privacy settings on your Claude account, and leave out anything you wouldn't want to send. For company material, use your company's Claude plan.
@@ -58,6 +58,16 @@ Then choose where your second brain will live:
 
 You're set up. Skip ahead to [Using your second brain](#using-your-second-brain).
 
+#### Optional: keep version history on GitHub
+
+You can work on your computer and still save every change to a private GitHub repository. That gives you version history and a backup, and it works with either way of paying. The trade-off is that your files are then stored on GitHub too.
+
+Do this instead of downloading the ZIP in step 1:
+
+1. **Create a private repository** from this template, as in [step 1 of Option B](#option-b-github-and-cloud-sessions). You don't need the other Option B steps.
+2. **Clone it to your computer.** [GitHub Desktop](https://desktop.github.com) is the easiest way, and it signs you in to GitHub too.
+3. **Open the cloned folder in Claude Code**, as in step 2 above. When Claude finishes adding knowledge, it saves the changes to `main` on GitHub.
+
 ### Option B: GitHub and cloud sessions
 
 > [!WARNING]
@@ -71,7 +81,13 @@ If you're setting this up for a team, one person does steps 1 and 2, and then ev
 
    On a Claude Team or Enterprise plan, an owner may first have to turn on the GitHub connector under **Organization settings > Connectors**. If the repository belongs to a GitHub organization, one of its owners may have to approve the app.
 
-4. **Check that it works.** Start a cloud session: at [claude.ai/code](https://claude.ai/code), choose your repository in the selector by the message box, then send this message:
+4. **Check that it works.** Start a cloud session in any of these ways:
+
+   - **Browser** (nothing to install): at [claude.ai/code](https://claude.ai/code), choose your repository in the selector by the message box.
+   - **Claude desktop app**: open the Code tab, choose to work in the cloud instead of locally, and select your repository.
+   - **Command line**: from a clone of your repository, run `claude --cloud "your message"`.
+
+   Then send this message:
 
    ```
    /oracle what is in this wiki?
@@ -98,7 +114,7 @@ These steps work the same way in both options, except where noted. The three man
 
 3. **Save the changes.**
 
-   - **On your computer**: there's nothing to do. The files in your folder are already updated.
+   - **On your computer**: there's nothing to do. The files in your folder are already updated. If you [keep version history on GitHub](#optional-keep-version-history-on-github), Claude also saves them to `main` there, as in the cloud.
    - **In the cloud**: Claude saves finished knowledge straight to `main`, the shared version that every new session starts from. There's no pull request to open. It should tell you when it's done. If it says the changes are on another branch, reply "push this to main".
 
 4. **Ask questions.** The Oracle answers from the wiki and cites the pages it used:
