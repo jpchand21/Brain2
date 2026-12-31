@@ -27,7 +27,7 @@ You need a paid Claude plan, because [Claude Code](https://claude.com/claude-cod
 | **Best for** | Personal or private material | A team working on one second brain |
 | **Your files are kept** | Only on your computer, unless you back them up elsewhere | In a private GitHub repository |
 | **Claude works** | On your computer | In a cloud session, on a copy of the repository |
-| **Version history** | Only if you set it up | Yes, every change can be reviewed and undone |
+| **Version history** | Only if you set it up | Yes, every change is recorded and can be undone |
 | **You need** | The Claude desktop app or the command line | A GitHub account; nothing to install |
 
 > [!NOTE]
@@ -94,7 +94,7 @@ These steps work the same way in both options, except where noted. The three man
 3. **Save the changes.**
 
    - **On your computer**: there's nothing to do. The files in your folder are already updated.
-   - **In the cloud**: look over the changes, click **Create PR**, then open the pull request on GitHub and merge it into `main`. Do this after every session that changes something. The next session starts from `main`, so it won't include anything you haven't merged.
+   - **In the cloud**: Claude saves finished knowledge straight to `main`, the shared version that every new session starts from. There's no pull request to open. It should tell you when it's done. If it says the changes are on another branch, reply "push this to main".
 
 4. **Ask questions.** The Oracle answers from the wiki and cites the pages it used:
 
@@ -118,10 +118,12 @@ Once you're comfortable adding files by hand, you can automate it. Material from
 
 ### Working as a team
 
-- **Choose one owner** who reviews and merges changes to the wiki.
-- **Ingest one source at a time**, and merge it before starting the next. Every ingest updates `index.md` and `log.md`, so two at once are likely to conflict.
+- **`main` is the single source of truth.** Everyone's sessions start from it and save back to it, and GitHub keeps the full history. To undo something, ask Claude to revert it.
+- **Rule changes get a second look.** Changes to the Constitution or the skills affect everyone, so Claude puts those on a branch for a pull request instead. If you'd rather review everything, or nothing, ask the Architect to change the rule.
+- **Try not to ingest at the same moment.** Every ingest updates `index.md` and `log.md`. If two people overlap, Claude combines both sets of changes, but taking turns is safer.
+- **Choose one person to look after the wiki**, who runs a lint now and then and settles any contradictions it finds.
 - **Assume everyone sees everything.** Anyone with access to the repository can read all of it, so leave out anything that only some of the team should see.
-- **Mix local and cloud if you like.** Someone who prefers their own computer can clone the repository, pull before they start, and push their changes to a branch for the owner to merge.
+- **Mix local and cloud if you like.** Someone who prefers their own computer can clone the repository and work there. The same rule applies: Claude gets the latest version first, and saves back to `main`.
 
 ## How the knowledge base works
 

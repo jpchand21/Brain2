@@ -1,7 +1,7 @@
 # Wiki Index
 
 **Purpose**: Master catalog of all wiki pages with one-line summaries
-**Last Updated**: 2026-12-23
+**Last Updated**: 2026-12-31
 
 ---
 
@@ -18,6 +18,7 @@ Architecture decisions and design rationale are tracked in `decision_log/`
 - **[[decision_log/initial-system-design]]**: Core architecture of the Second Brain system
 - **[[decision_log/reserved-directories]]**: Why the empty placeholder directories are kept and what each is for
 - **[[decision_log/constitution-filename]]**: Why the Constitution is named `CLAUDE.md` and how the repository works as a template
+- **[[decision_log/saving-to-main]]**: Why finished knowledge goes straight to `main` and rule changes do not
 
 ---
 
@@ -52,6 +53,6 @@ General knowledge pages about concepts, entities, and topics are organized in `c
 
 ## Statistics
 
-- **Total Pages**: 4
+- **Total Pages**: 5
 - **Last Ingest**: None yet
 - **Last Lint**: Not yet performed
