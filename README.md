@@ -32,8 +32,7 @@ You need [Claude Code](https://claude.com/claude-code), either in the Claude des
 
    - **Without GitHub**: on the same page, click **Code**, then **Download ZIP**, and unzip it. Your copy stays on your computer, so back it up yourself.
 
-   > [!WARNING]
-   > **Don't use Fork for a second brain you'll put real notes in.** A fork of a public repository is always public, so anything you push to it can be read by anyone.
+   > ⚠️ **Don't use Fork for a second brain you'll put real notes in.** A fork of a public repository is always public, so anything you push to it can be read by anyone.
 
    Then open your copy's folder in one of two ways:
 
