@@ -22,7 +22,7 @@ It has four parts:
 
 This runs on [Claude Code](https://claude.com/claude-code), which isn't included in the free Claude plan. There are two ways to pay for it:
 
-- **Pay as you go**: a good way to try this out if you don't have Claude Code yet. Sign in with a [Claude Console](https://platform.claude.com) account and pay only for what you use. This works in the terminal on your own computer, but not in cloud sessions.
+- **Pay as you go**: a good way to try this out if you don't have Claude Code yet. Sign in with a [Claude Console](https://platform.claude.com) account and pay only for what you use. This works on your own computer, in the desktop app or the command line, but not in cloud sessions.
 - **Subscription**: a Claude plan that includes Claude Code (Pro or higher). This works both on your computer and in the cloud.
 
 Then choose where your second brain will live:
@@ -43,7 +43,7 @@ Then choose where your second brain will live:
 1. **Download a copy.** On [this repo's page](https://github.com/jpchand21/Brain2), click **Code**, then **Download ZIP**, and unzip it somewhere you'll find it again.
 2. **Open it in Claude Code**, in one of two ways:
 
-   - **Claude desktop app** (easier): open the Code tab, choose to work locally instead of in the cloud, and select the folder.
+   - **Claude desktop app** (easier): open the Code tab, choose to work locally instead of in the cloud, and select the folder. To pay as you go, choose the Claude API account option on the app's sign-in screen, then **Sign in with Claude Console**.
    - **Command line**: go to the folder and start Claude Code.
 
      ```bash
