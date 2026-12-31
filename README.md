@@ -65,6 +65,7 @@ If you're setting this up for a team, one person does steps 1 and 2, and then ev
 3. **Connect Claude to GitHub.** Go to [claude.ai/code](https://claude.ai/code), sign in, and follow the prompts to sign in to GitHub and install the Claude GitHub App. Claude needs the app to open a private repository. When GitHub asks which repositories it can use, you can pick just this one.
 
    On a Claude Team or Enterprise plan, an owner may first have to turn on the GitHub connector under **Organization settings > Connectors**. If the repository belongs to a GitHub organization, one of its owners may have to approve the app.
+
 4. **Check that it works.** Start a cloud session: at [claude.ai/code](https://claude.ai/code), choose your repository in the selector by the message box, then send this message:
 
    ```
