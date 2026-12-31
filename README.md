@@ -20,21 +20,28 @@ It has four parts:
 
 ## Getting started
 
-You need [Claude Code](https://claude.com/claude-code), either in the Claude desktop app or as the command-line tool.
+You need [Claude Code](https://claude.com/claude-code), either in the Claude desktop app or as the command-line tool. Claude Code comes with paid Claude plans, not the free one.
 
-1. **Make your own copy and open it in Claude Code.** Fork this repo, or clone it and push it to a repository of your own:
+1. **Make your own private copy and open it in Claude Code.** There are two ways to get a copy:
 
-   ```bash
-   git clone https://github.com/jpchand21/Brain2.git
-   ```
-
-   Then open the folder in one of two ways:
-
-   - **Claude desktop app** (easier): open the Code tab and choose the `Brain2` folder.
-   - **Command line**: start Claude Code from inside the folder.
+   - **With GitHub** (recommended, because your work is backed up online): on [this repo's page](https://github.com/jpchand21/Brain2), click **Use this template**, then **Create a new repository**, and choose **Private**. Then clone your new repository, using your own username and repository name:
 
      ```bash
-     cd Brain2
+     git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
+     ```
+
+   - **Without GitHub**: on the same page, click **Code**, then **Download ZIP**, and unzip it. Your copy stays on your computer, so back it up yourself.
+
+   > [!WARNING]
+   > **Don't use Fork for a second brain you'll put real notes in.** A fork of a public repository is always public, so anything you push to it can be read by anyone.
+
+   Then open your copy's folder in one of two ways:
+
+   - **Claude desktop app** (easier): open the Code tab and choose the folder.
+   - **Command line**: go to the folder and start Claude Code.
+
+     ```bash
+     cd YOUR-REPO
      ```
 
      ```bash
@@ -54,6 +61,8 @@ You need [Claude Code](https://claude.com/claude-code), either in the Claude des
    ```
 
    It writes or updates pages under `knowledge_base/wiki/content/`, links them to related pages, and records the change in `index.md` and `log.md`.
+
+   To check that it worked, open `knowledge_base/wiki/index.md`. Your new pages should be listed there.
 
 4. **Ask questions.** The Oracle answers from the wiki and cites the pages it used:
 
