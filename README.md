@@ -20,7 +20,12 @@ It has four parts:
 
 ## Getting started
 
-You need a paid Claude plan (Pro or higher), because [Claude Code](https://claude.com/claude-code) isn't included in the free one. If you'll only work in the terminal on your own computer, a pay-as-you-go [Claude Console](https://platform.claude.com) account works too. Then choose where your second brain will live:
+This runs on [Claude Code](https://claude.com/claude-code), which isn't included in the free Claude plan. There are two ways to pay for it:
+
+- **Pay as you go**: a good way to try this out if you don't have Claude Code yet. Sign in with a [Claude Console](https://platform.claude.com) account and pay only for what you use. This works in the terminal on your own computer, but not in cloud sessions.
+- **Subscription**: a Claude plan that includes Claude Code (Pro or higher). This works both on your computer and in the cloud.
+
+Then choose where your second brain will live:
 
 | | [On your computer](#option-a-on-your-computer) | [GitHub and the cloud](#option-b-github-and-cloud-sessions) |
 |---|---|---|
