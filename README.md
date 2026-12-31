@@ -33,15 +33,12 @@ You need a paid Claude plan, because [Claude Code](https://claude.com/claude-cod
 > [!NOTE]
 > Working on your computer keeps your files off GitHub and off cloud machines, but Claude still has to read a file to work with it, and what it reads is sent to Anthropic. Check the privacy settings on your Claude account, and leave out anything you wouldn't want to send. For company material, use your company's Claude plan.
 
-> [!WARNING]
-> **Don't fork this repo for a second brain you'll put real notes in.** A fork of a public repository is always public, so anyone could read what you push to it. Both options below give you a private copy.
-
 ### Option A: On your computer
 
 1. **Download a copy.** On [this repo's page](https://github.com/jpchand21/Brain2), click **Code**, then **Download ZIP**, and unzip it somewhere you'll find it again.
 2. **Open it in Claude Code**, in one of two ways:
 
-   - **Claude desktop app** (easier): open the Code tab, choose to work locally, not in the cloud, and select the folder.
+   - **Claude desktop app** (easier): open the Code tab, choose to work locally instead of in the cloud, and select the folder.
    - **Command line**: go to the folder and start Claude Code.
 
      ```bash
@@ -52,46 +49,38 @@ You need a paid Claude plan, because [Claude Code](https://claude.com/claude-cod
      claude
      ```
 
-3. **Back it up.** Nothing else holds a copy of your second brain, so include the folder in your normal backups.
+3. **Back it up.** This folder is the only copy of your second brain, so include it in your normal backups.
 
-Now go to [Using your second brain](#using-your-second-brain).
+You're set up. Skip ahead to [Using your second brain](#using-your-second-brain).
 
 ### Option B: GitHub and cloud sessions
 
-One person does steps 1 and 2. Everyone on the team does steps 3 and 4 with their own Claude and GitHub accounts.
+> [!WARNING]
+> **Don't use GitHub's Fork button for this.** A fork of a public repository is always public, so anyone could read the notes you add. Step 1 gives you a private copy instead.
+
+If you're setting this up for a team, one person does steps 1 and 2, and then everyone does steps 3 and 4 with their own Claude and GitHub accounts. If you're working alone, skip step 2.
 
 1. **Create a private repository.** On [this repo's page](https://github.com/jpchand21/Brain2), click **Use this template**, then **Create a new repository**, and choose **Private**.
 2. **Invite your team.** In the new repository on GitHub, open **Settings**, then **Collaborators**, and add each person.
 3. **Connect Claude to GitHub.** Go to [claude.ai/code](https://claude.ai/code), sign in, and follow the prompts to sign in to GitHub and install the Claude GitHub App. Claude needs the app to open a private repository. When GitHub asks which repositories it can use, you can pick just this one.
 
    On a Claude Team or Enterprise plan, an owner may first have to turn on the GitHub connector under **Organization settings > Connectors**. If the repository belongs to a GitHub organization, one of its owners may have to approve the app.
-4. **Start a cloud session.** At [claude.ai/code](https://claude.ai/code), choose your repository in the selector by the message box, then type your request. You can also start one from the Claude desktop app's Code tab by choosing a cloud environment.
+4. **Check that it works.** Start a cloud session: at [claude.ai/code](https://claude.ai/code), choose your repository in the selector by the message box, then send this message:
 
-**Each time you add something:**
+   ```
+   /oracle what is in this wiki?
+   ```
 
-1. **Upload the source to GitHub first.** In your repository, open `knowledge_base/raw/`, click **Add file**, then **Upload files**, and commit to `main`.
-2. **Start a new cloud session** and ask the Librarian to ingest it, as described [below](#using-your-second-brain).
-3. **Save the result.** Claude puts its changes on a separate branch. Look them over, click **Create PR**, then open the pull request on GitHub and merge it.
-
-A cloud session starts from what's in `main`, so changes that haven't been merged won't be in the next one. Anything that never reached GitHub can be lost when a session has been idle.
-
-**Working as a team:**
-
-- **Choose one owner** who reviews and merges changes to the wiki.
-- **Ingest one source at a time**, and merge before starting the next. Every ingest updates `index.md` and `log.md`, so two at once will conflict.
-- **Assume everyone sees everything.** Anyone with access to the repository can read all of it, so leave out anything that only some of the team should see.
-
-If someone would rather work on their own computer, they can clone the repository, pull before they start, and push their changes to a branch when they finish.
+   It should tell you that the wiki only has pages about the system itself so far.
 
 ## Using your second brain
 
-These steps are the same in both options. The three manager skills load automatically from `.claude/skills/`.
+These steps work the same way in both options, except where noted. The three manager skills load automatically from `.claude/skills/`.
 
 1. **Add a source.** Put an article, a set of notes or any other document in `knowledge_base/raw/`.
 
-   With cloud sessions, upload it to GitHub before you start the session.
-
-   Adding files by hand is the simplest way to start. You can also build automatic ingestion from wherever your material lives, such as Google Drive, using an MCP connector or another automated method that delivers new documents to `raw/` and triggers the Librarian.
+   - **On your computer**: copy the file into the folder.
+   - **In the cloud**: open that folder in your repository on GitHub, click **Add file**, then **Upload files**, and commit to `main`. Then start a new cloud session, so that Claude sees the file.
 
 2. **Ingest it.** Ask the Librarian to process the file:
 
@@ -99,27 +88,39 @@ These steps are the same in both options. The three manager skills load automati
    /librarian ingest knowledge_base/raw/my-notes.md
    ```
 
-   It writes or updates pages under `knowledge_base/wiki/content/`, links them to related pages, and records the change in `index.md` and `log.md`.
+   It writes or updates pages under `knowledge_base/wiki/content/`, links them to related pages, and records the change in `index.md` and `log.md`. To check that it worked, open `knowledge_base/wiki/index.md`: your new pages should be listed there.
 
-   To check that it worked, open `knowledge_base/wiki/index.md`. Your new pages should be listed there.
+3. **Save the changes.**
 
-3. **Ask questions.** The Oracle answers from the wiki and cites the pages it used:
+   - **On your computer**: there's nothing to do. The files in your folder are already updated.
+   - **In the cloud**: look over the changes, click **Create PR**, then open the pull request on GitHub and merge it into `main`. Do this after every session that changes something. The next session starts from `main`, so it won't include anything you haven't merged.
+
+4. **Ask questions.** The Oracle answers from the wiki and cites the pages it used:
 
    ```
    /oracle what do we know about <topic>?
    ```
 
-4. **Keep it healthy.** Every so often, run a lint to find contradictions, stale claims, orphan pages and missing links:
+5. **Keep it healthy.** Every so often, run a lint to find contradictions, stale claims, orphan pages and missing links:
 
    ```
    /librarian lint
    ```
 
-5. **Make it yours.** For a new folder, a rule change or your own output skills and agents, go through the Architect so the Constitution stays accurate:
+6. **Make it yours.** For a new folder, a rule change or your own output skills and agents, go through the Architect so the Constitution stays accurate:
 
    ```
    /architect
    ```
+
+Once you're comfortable adding files by hand, you can automate it. Material from somewhere like Google Drive can be delivered to `raw/` through an MCP connector or another automated method, which then triggers the Librarian.
+
+### Working as a team
+
+- **Choose one owner** who reviews and merges changes to the wiki.
+- **Ingest one source at a time**, and merge it before starting the next. Every ingest updates `index.md` and `log.md`, so two at once are likely to conflict.
+- **Assume everyone sees everything.** Anyone with access to the repository can read all of it, so leave out anything that only some of the team should see.
+- **Mix local and cloud if you like.** Someone who prefers their own computer can clone the repository, pull before they start, and push their changes to a branch for the owner to merge.
 
 ## How the knowledge base works
 
@@ -263,7 +264,7 @@ Brain2/
 
 The Constitution also sets aside `knowledge_base/outputs/`, `agents/`, `assets/`, `reports/` and `.claude/tasks/` for the output skills and agents you add. They start out empty.
 
-## Using this template
+## About this template
 
 This repo is a starting point, not a product. It gives you the structure, the rules and the three manager skills, with a wiki that holds only pages about the system itself. Everything after that is your own: the sources you ingest, the knowledge that builds up, and the output skills and agents you write for your work. Once you copy it, your version and this one go their separate ways.
 
